@@ -2780,6 +2780,7 @@ For more information please look at these great explanations:
 - [OpenSSL example configuration file](https://www.tbs-certificats.com/openssl-dem-server-cert.cnf)
 - [Object Identifiers (OIDs)](https://www.alvestrand.no/objectid/)
 - [openssl objects.txt](https://github.com/openssl/openssl/blob/master/crypto/objects/objects.txt)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families and 28 languages via REST API and MCP.
 
 ###### List available EC curves
 
